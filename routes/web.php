@@ -13,6 +13,10 @@ use App\Http\Controllers\FormController;
 | be assigned to the "web" middleware group. Make something great!
 |
 */
+//sql route controller
+use App\Http\Controllers\DBController;
+
+
 
 use App\Http\Controllers\UserController;
 Route::get('/', function () {
@@ -32,3 +36,7 @@ Route::post('addUser',[UserController::class,'addUser']);
 Route::view('form2','form2');
 ////////////action//////controller//////class//method of controller
 Route::post('addUser2',[FormController::class,'addUser2']);
+
+
+//sql connection:
+Route::get('user',[DBController::class,'user']);
